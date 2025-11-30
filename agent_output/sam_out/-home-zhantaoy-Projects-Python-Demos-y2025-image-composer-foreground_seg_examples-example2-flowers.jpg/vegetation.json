@@ -1,0 +1,9 @@
+{
+    "original_image_path": "/home/zhantaoy/Projects/Python/Demos/y2025/image-composer/foreground_seg_examples/example2-flowers.jpg",
+    "output_image_path": "agent_output/sam_out/-home-zhantaoy-Projects-Python-Demos-y2025-image-composer-foreground_seg_examples-example2-flowers.jpg/vegetation.png",
+    "orig_img_h": 1200,
+    "orig_img_w": 1200,
+    "pred_boxes": [],
+    "pred_masks": [],
+    "pred_scores": []
+}

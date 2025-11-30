@@ -1,0 +1,9 @@
+{
+    "original_image_path": "/home/zhantaoy/Projects/Python/Demos/y2025/image-composer/foreground_seg_examples/example4-products.png",
+    "output_image_path": "agent_output/sam_out/-home-zhantaoy-Projects-Python-Demos-y2025-image-composer-foreground_seg_examples-example4-products.png/electronics and snacks.png",
+    "orig_img_h": 1024,
+    "orig_img_w": 1024,
+    "pred_boxes": [],
+    "pred_masks": [],
+    "pred_scores": []
+}

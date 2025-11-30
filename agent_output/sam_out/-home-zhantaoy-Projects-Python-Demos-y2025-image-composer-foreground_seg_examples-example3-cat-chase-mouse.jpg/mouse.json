@@ -1,0 +1,20 @@
+{
+    "original_image_path": "/home/zhantaoy/Projects/Python/Demos/y2025/image-composer/foreground_seg_examples/example3-cat-chase-mouse.jpg",
+    "output_image_path": "agent_output/sam_out/-home-zhantaoy-Projects-Python-Demos-y2025-image-composer-foreground_seg_examples-example3-cat-chase-mouse.jpg/mouse.png",
+    "orig_img_h": 630,
+    "orig_img_w": 1200,
+    "pred_boxes": [
+        [
+            0.13777808845043182,
+            0.550146758556366,
+            0.1833372265100479,
+            0.10957837104797363
+        ]
+    ],
+    "pred_masks": [
+        "k_V35_c04L3M2O2M2O1O1O1N2O1O1O1O1N2O1N2O1O10On]OPO`a0P1^^OSOaa0n0]^OSOca0m0\\^OUOca0k0]^OUOca0k0\\^OVOda0k0Z^OVOfa0k0Y^OTOha0m0U^OTOla0Z11N2O2N100O1O10000O100000O2O1O0O11K40000O110O0000O10001N10000O1000000O1000000000000000001O000001O000000001O0001O0S^OdN`a0\\1_^OfNaa0Z1^^OfNba0Z1^^OfNba0Z1^^OfNba0Z1^^OgNaa0Z1^^OfNca0Y1]^OgNca0Y1]^OhNba0X1]^OiNca0W1]^OiNda0V1[^OkNea0T1\\^OlNda0T1[^OmNea0S1[^OmNfa0R1Y^OoNga0Q1X^OoNia0Q1U^OnNoa0R1P^OmNQb0[12N1O2NU^OcN`a0\\1^^OfNba0Y1^^OiNba0T1^^OnNca0P1]^OQOea0m0Y^OUOia0k0R^OXOSb0R14M2M3L4M2\\O_]OLgb00b0O1O1O1O1O010O10O01O10O01O01O01O01O01O010O0001O00001O01O01O00001O01O01O01O01O01O01O01O00010O00010O0000010O0000010O0000010O000000001O0000000001O000000O1000000000000000000000000000000000001O0000001O00ePe?"
+    ],
+    "pred_scores": [
+        0.9375
+    ]
+}

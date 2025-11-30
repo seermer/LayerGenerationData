@@ -1,0 +1,9 @@
+{
+    "original_image_path": "/home/zhantaoy/Projects/Python/Demos/y2025/image-composer/foreground_seg_examples/example1-person-walking-dog.jpg",
+    "output_image_path": "agent_output/sam_out/-home-zhantaoy-Projects-Python-Demos-y2025-image-composer-foreground_seg_examples-example1-person-walking-dog.jpg/foreground objects.png",
+    "orig_img_h": 408,
+    "orig_img_w": 612,
+    "pred_boxes": [],
+    "pred_masks": [],
+    "pred_scores": []
+}
